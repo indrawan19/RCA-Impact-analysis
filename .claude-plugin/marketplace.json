@@ -1,0 +1,14 @@
+{
+  "name": "rca-impact-analysis",
+  "description": "Skill internal tim engineering untuk RCA dan impact analysis",
+  "owner": {
+    "name": "Tim Engineering"
+  },
+  "plugins": [
+    {
+      "name": "rca-tools",
+      "source": "./plugins/rca-tools",
+      "description": "Membuat dokumen RCA & Impact Analysis dengan format standar tim"
+    }
+  ]
+}

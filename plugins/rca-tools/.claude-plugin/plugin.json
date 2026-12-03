@@ -1,0 +1,8 @@
+{
+  "name": "rca-tools",
+  "description": "Membuat dokumen RCA & Impact Analysis dengan format standar tim",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tim Engineering"
+  }
+}
