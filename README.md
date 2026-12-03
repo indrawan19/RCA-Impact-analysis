@@ -7,7 +7,7 @@ Skill Claude Code untuk membuat dokumen RCA (Root Cause Analysis) dan Impact Ana
 Jalankan di terminal:
 
 ```bash
-claude plugin marketplace add <NAMA-AKUN-ATAU-ORG>/RCA-Impact-analysis
+claude plugin marketplace add indrawan19/RCA-Impact-analysis
 claude plugin install rca-tools@rca-impact-analysis
 ```
 
